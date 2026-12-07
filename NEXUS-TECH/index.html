@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>NEXUS TECH</title>
+</head>
+<body>
+
+    <nav id="navegacion">
+        <h2>NEXUS TECH</h2>
+
+        <div class="menu">
+            <a href="#header">Inicio</a>
+            <a href="#descripcion">Nosotros</a>
+            <a href="#inventario">Productos</a>
+            <a href="#beneficios">Beneficios</a>
+            <a href="#contactos">Contactos</a>
+        </div>
+    </nav>
+
+    <header id="header">
+        <div class="portada-contenido">
+            <p class="eslogan">Conecta con el futuro</p>
+            <h1>Dispositivos electrónicos que se adaptan a tu estilo de vida</h1>
+            <a class="boton" href="#inventario">Explorar</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="descripcion">
+            <div>
+                <img src="imagenes/laptop.png" alt="Laptop de última generación">
+            </div>
+
+            <div>
+                <h2 id="titulo-descripcion">Acerca de nosotros</h2>
+
+                <p>En NEXUS TECH ofrecemos productos tecnológicos de alta calidad,
+                    dispositivos electrónicos innovadores y accesorios que se
+                    adaptan a tus necesidades. Nuestro compromiso es brindarte
+                    tecnología, confianza y excelencia en cada compra.</p>
+
+                <a class="boton" href="#contactos">MÁS INFORMACIÓN</a>
+            </div>
+        </section>
+
+        <section id="inventario">
+            <div class="inventario">
+                <h2 id="titulo-inventario">Nuestros productos</h2>
+                <p class="inventario-subtitulo">Explora nuestro catálogo tecnológico</p>
+                <p>Productos de alta calidad con garantía y tecnología innovadora.</p>
+            </div>
+
+            <article class="producto">
+                <img src="imagenes/laptop.png" alt="Laptop">
+                <h3>Laptops</h3>
+                <p>Potencia y rendimiento para tus actividades diarias.</p>
+                <p class="precio">$699.99</p>
+                <a class="boton" href="#formulario">Consultar producto</a>
+            </article>
+
+            <article class="producto">
+                <img src="imagenes/celular.png" alt="Celular">
+                <h3>Smartphones</h3>
+                <p>Innovación y conectividad al alcance de tus manos.</p>
+                <p class="precio">$899.99</p>
+                <a class="boton" href="#formulario">Consultar producto</a>
+            </article>
+
+            <article class="producto">
+                <img src="imagenes/audifonos.png" alt="Audífonos">
+                <h3>Audífonos</h3>
+                <p>Disfruta de una experiencia de sonido envolvente.</p>
+                <p class="precio">$79.99</p>
+                <a class="boton" href="#formulario">Consultar producto</a>
+            </article>
+
+            <article class="producto">
+                <img src="imagenes/rtx5090.png" alt="Tarjeta gráfica RTX 5090">
+                <h3>RTX 5090</h3>
+                <p>Máximo poder gráfico para gaming y trabajo de alto rendimiento.</p>
+                <p class="precio">$2499.99</p>
+                <a class="boton" href="#formulario">Consultar producto</a>
+            </article>
+        </section>
+
+        <section id="beneficios">
+            <h2 id="titulo-beneficios">¿Por qué elegirnos?</h2>
+            <p>Tu confianza es nuestro principal compromiso.</p>
+
+            <div class="beneficios-contenido">
+
+                <article class="beneficio">
+                    <h3>Garantía y calidad</h3>
+                    <p>Ofrecemos productos originales y de alta calidad para garantizar tu satisfacción.</p>
+                </article>
+
+                <article class="beneficio">
+                    <h3>Envíos nacionales</h3>
+                    <p>Recibe tus productos tecnológicos de manera segura en todo Ecuador.</p>
+                </article>
+
+                <article class="beneficio">
+                    <h3>Soporte técnico</h3>
+                    <p>Contamos con asesoramiento personalizado para ayudarte con tus necesidades.</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="contactos">
+            <h2 id="titulo-contacto">Contáctanos</h2>
+
+            <address class="contactos-contenido">
+
+                <div class="contacto">
+                    <h3>
+                        <a href="tel:+593990000000">
+                            <img src="imagenes/telefono.png" alt="Teléfono">
+                        </a>
+                    </h3>
+                    <p>099 000 0000</p>
+                </div>
+
+                <div class="contacto">
+                    <h3>
+                        <a href="mailto:contacto@example.com">
+                            <img src="imagenes/email.png" alt="Correo electrónico">
+                        </a>
+                    </h3>
+                    <p>contacto@example.com</p>
+                </div>
+
+                <div class="contacto">
+                    <h3>
+                        <a href="https://www.google.com/maps/search/Santo+Domingo+Ecuador">
+                            <img src="imagenes/ubicacion.png" alt="Ubicación">
+                        </a>
+                    </h3>
+                    <p>Santo Domingo - Ecuador</p>
+                </div>
+
+            </address>
+        </section>
+
+        <section id="formulario">
+            <h2 id="titulo-formulario">Envíanos un mensaje</h2>
+            <p>Estamos disponibles para resolver tus dudas y consultas.</p>
+
+            <form class="formulario-contacto">
+
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre"
+                    placeholder="Escribe tu nombre" required>
+
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo"
+                    placeholder="Escribe tu correo" required>
+
+                <label for="asunto">Asunto</label>
+                <input type="text" id="asunto" name="asunto"
+                    placeholder="Motivo de tu consulta" required>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="5"
+                    placeholder="Escribe tu mensaje" required></textarea>
+
+                <button class="boton" type="submit">Enviar mensaje</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer id="footer">
+
+        <p>&copy; 2026 NEXUS TECH. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
